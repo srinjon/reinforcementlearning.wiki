@@ -4,7 +4,7 @@ It is another type of **machine learning** model where you train an agent to exe
 In this scenario, your car handles such actions as going to move forward, stopping, or turning through the street. At first, the car might make mistakes, but over time, it improves by trying, failing, and adjusting according to the environment. You can also provide such feedback according to your car’s action. If your car is staying in the correct lane and following traffic rules, then you can provide such positive feedback, but if it is making such mistakes as crashing, running a red light, or driving off the road, then you can give negative feedback until it becomes good at making safe and efficient decisions.
 
 ## Why Reinforcement Learning(RL) is required?
-#### 1. Learning from Experience
+### 1. Learning from Experience
 Reinforcement learning is essential because it enables machines to learn from experience. By this method, your machine will learn and make its own decisions with time instead of relying on labelled data as in supervised learning. This machine is called an agent, which can perform various tasks in different situations and receive feedback in the form of rewards or penalties. Through this RL method, your agent will be able to solve any long-term problem, and it can adjust and improve itself in any different scenario.
 
 For example, when you are teaching a robot to navigate a room, it will initially explore different paths and finally find the best way. This approach is also effective when an agent needs to quickly find a solution to challenging situations, such as in self-driving cars or stock trading.
